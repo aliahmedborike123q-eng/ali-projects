@@ -18,3 +18,13 @@
 | نخلة | [متجر التطبيقات](https://github.com/aliahmedborike123q-eng/nakhla-app-store) |
 | تطبيقات أندرويد | [الإصدارات على GitHub](https://github.com/aliahmedborike123q-eng/ali-apps) |
 | أدوات صناعة المحتوى | [GitHub Actions وقوالب التشغيل](https://github.com/aliahmedborike123q-eng/Content-Creation-Infrastructure/actions/workflows/render-and-publish.yml) |
+| Four Minutes | [افتح المستودع](https://github.com/aliahmedborike123q-eng/four-minutes) |
+| مدينة القوانين | [افتح المستودع](https://github.com/aliahmedborike123q-eng/madinat-al-qawanin) |
+| متجر علي | [افتح المستودع](https://github.com/aliahmedborike123q-eng/ali-matgar) |
+| German Shadowing | [افتح المستودع](https://github.com/aliahmedborike123q-eng/german-shadowing) |
+| Echo Deutsch | [افتح المستودع](https://github.com/aliahmedborike123q-eng/echo-deutsch) |
+| درب | [افتح المستودع](https://github.com/aliahmedborike123q-eng/darb) |
+| حاسباتي | [افتح المستودع](https://github.com/aliahmedborike123q-eng/hasebaty-tools) |
+| اختبار مستوى الألماني | [افتح المستودع](https://github.com/aliahmedborike123q-eng/level-test) |
+| Stickman Paradox | [افتح المستودع](https://github.com/aliahmedborike123q-eng/stickman-paradox) |
+| الحسبة | [افتح المستودع](https://github.com/aliahmedborike123q-eng/al-hasba) |
